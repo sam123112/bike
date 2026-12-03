@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Palette */
+  --color-bike-black: #101010;
+  --color-bike-white: #ffffff;
+  --color-bike-green: #b7f34a;
+  --color-bike-green-hover: #a6e338;
+  --color-bike-bg: #f5f6f4;
+  --color-bike-surface: #ffffff;
+  --color-bike-border: #e5e7e2;
+  --color-bike-text: #202020;
+  --color-bike-muted: #777777;
+  --color-bike-success: #22c55e;
+  --color-bike-error: #ef4444;
+  --color-bike-warning: #f59e0b;
+
+  /* Typography */
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-bike-text);
+    background-color: var(--color-bike-bg);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--color-bike-bg);
+    color: var(--color-bike-text);
+  }
+
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-bike-black);
+    outline-offset: 2px;
+  }
+}
